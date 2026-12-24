@@ -1,0 +1,12 @@
+check,affected,before,after,handling
+UTC timestamps,102224,340249,340249,Shift Z rows +330 minutes. App times already IST.
+Band changes,17710,340249,340249,Diagnostic before deduplication
+Launch boundary changes,201,340249,340249,Use IST placement time
+QA customer mismatch,917,340249,340249,Only test rows lack a customer. Count overlaps later exclusions.
+City aliases,102359,340249,340249,"Use store city, cross-check customer and rider"
+Duplicate IDs,3702,340249,336547,"1133 exact, 2569 other redundant rows. All business fields agree after normalization."
+Test orders,900,336547,335647,Exclude all test statuses
+Refund rows,10005,335647,325642,"Strip -R, link absolute GMV to original order"
+Cancelled,8661,325642,316981,Exclude from every outcome
+Zero-order store nights,0,896,896,Keep cost in full grid for pooled results
+Delivered post-launch,173726,316981,173726,Weeks 1 to 8 for post-launch metrics
